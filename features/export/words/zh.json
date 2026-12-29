@@ -1,0 +1,53 @@
+{
+  "Close": "关闭",
+  "Download": "下载",
+  "Share or save": "分享或保存",
+  "Cancel": "取消",
+  "Your file is ready": "文件已准备好",
+  "Downloading {name}": "正在下载 {name}",
+  "If nothing is saved, open the app in its own tab.": "如果没有保存任何文件，请在单独的标签页中打开应用。",
+  "This preview cannot save files. Open the app in its own tab and try again.": "此预览无法保存文件。请在单独的标签页中打开应用后重试。",
+  "Sharing did not work here. Use Download.": "此处无法分享。请使用“下载”。",
+  "There is nothing to export yet.": "还没有可导出的内容。",
+  "The list could not be read. Try again.": "无法读取列表。请重试。",
+  "Making page {n} of {total}…": "正在生成第 {n} 页，共 {total} 页…",
+  "A PDF holds up to {n} rows. Use the spreadsheet for a longer list.": "一个 PDF 最多容纳 {n} 行。更长的列表请使用表格。",
+  "This list would fill more than {n} pages. Use the spreadsheet for it.": "此列表将超过 {n} 页。请使用表格。",
+  "The PDF could not be made on this device.": "无法在此设备上生成 PDF。",
+  "TRUE": "是",
+  "FALSE": "否",
+  "Add from a spreadsheet": "从表格添加",
+  "Choose a file": "选择文件",
+  "Leave out": "不使用",
+  "Adding…": "正在添加…",
+  "Choose a CSV file. In Excel, Numbers or Google Sheets, save or export the sheet as CSV. The first row holds the headings.": "请选择 CSV 文件。在 Excel、Numbers 或 Google 表格中，将工作表保存或导出为 CSV。第一行是标题。",
+  "Rows to add: {n}.": {
+    "other": "{n} 行可以添加。"
+  },
+  "Rows that cannot be added: {n}.": {
+    "other": "{n} 行无法添加。"
+  },
+  "Row {n}: {why}": "第 {n} 行：{why}",
+  "More rows with problems: {n}.": {
+    "other": "还有 {n} 行有问题。"
+  },
+  "Choose which column is {column}.": "请选择哪一列是{column}。",
+  "More than one column could be {column}. Check that the right one is chosen.": "可能有多列是{column}。请确认选择的是正确的一列。",
+  "{column} is empty": "{column}为空",
+  "It has more values than headings": "值的数量多于标题",
+  "{column} is not a number": "{column}不是数字",
+  "{column} is not a date": "{column}不是日期",
+  "Add rows ({n})": {
+    "other": "添加 {n} 行"
+  },
+  "Rows added: {n}.": {
+    "other": "已添加 {n} 行。"
+  },
+  "That did not work. Check what was added, then try again.": "没有成功。请先查看已添加的内容，然后重试。",
+  "This is an Excel or Numbers file. Save or export it as CSV, then choose that file.": "这是 Excel 或 Numbers 文件。请先保存或导出为 CSV，再选择该文件。",
+  "This file could not be read. Choose a CSV file.": "无法读取此文件。请选择 CSV 文件。",
+  "This file is too big. The most is 5 MB.": "文件太大。最大为 5 MB。",
+  "This file has more than {n} rows. Split it into smaller files.": "此文件超过 {n} 行。请拆分成较小的文件。",
+  "This file has too many columns. Keep only the ones you need, then choose it again.": "此文件的列太多。请只保留需要的列，然后重新选择。",
+  "There are no rows under the headings.": "标题下面没有任何行。"
+}

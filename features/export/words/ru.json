@@ -1,0 +1,68 @@
+{
+  "Close": "Закрыть",
+  "Download": "Скачать",
+  "Share or save": "Отправить или сохранить",
+  "Cancel": "Отмена",
+  "Your file is ready": "Файл готов",
+  "Downloading {name}": "Скачивается {name}",
+  "If nothing is saved, open the app in its own tab.": "Если файл не сохранился, откройте приложение в отдельной вкладке.",
+  "This preview cannot save files. Open the app in its own tab and try again.": "В этом просмотре нельзя сохранять файлы. Откройте приложение в отдельной вкладке и попробуйте ещё раз.",
+  "Sharing did not work here. Use Download.": "Отправить отсюда не получилось. Нажмите «Скачать».",
+  "There is nothing to export yet.": "Пока нечего сохранять.",
+  "The list could not be read. Try again.": "Не удалось прочитать список. Попробуйте ещё раз.",
+  "Making page {n} of {total}…": "Готовится страница {n} из {total}…",
+  "A PDF holds up to {n} rows. Use the spreadsheet for a longer list.": "В PDF помещается не больше {n} строк. Для длинного списка выберите таблицу.",
+  "This list would fill more than {n} pages. Use the spreadsheet for it.": "Этот список занял бы больше {n} страниц. Выберите для него таблицу.",
+  "The PDF could not be made on this device.": "Не удалось создать PDF на этом устройстве.",
+  "TRUE": "Да",
+  "FALSE": "Нет",
+  "Add from a spreadsheet": "Добавить из таблицы",
+  "Choose a file": "Выбрать файл",
+  "Leave out": "Не использовать",
+  "Adding…": "Добавляем…",
+  "Choose a CSV file. In Excel, Numbers or Google Sheets, save or export the sheet as CSV. The first row holds the headings.": "Выберите файл CSV. В Excel, Numbers или Google Таблицах сохраните или экспортируйте лист в формате CSV. В первой строке должны быть заголовки.",
+  "Rows to add: {n}.": {
+    "one": "Можно добавить {n} строку.",
+    "few": "Можно добавить {n} строки.",
+    "many": "Можно добавить {n} строк.",
+    "other": "Можно добавить {n} строки."
+  },
+  "Rows that cannot be added: {n}.": {
+    "one": "Нельзя добавить {n} строку.",
+    "few": "Нельзя добавить {n} строки.",
+    "many": "Нельзя добавить {n} строк.",
+    "other": "Нельзя добавить {n} строки."
+  },
+  "Row {n}: {why}": "Строка {n}: {why}",
+  "More rows with problems: {n}.": {
+    "one": "Ещё {n} строка с ошибкой.",
+    "few": "Ещё {n} строки с ошибками.",
+    "many": "Ещё {n} строк с ошибками.",
+    "other": "Ещё {n} строки с ошибками."
+  },
+  "Choose which column is {column}.": "Выберите нужный столбец: {column}.",
+  "More than one column could be {column}. Check that the right one is chosen.": "Подходит несколько столбцов: {column}. Проверьте, что выбран нужный.",
+  "{column} is empty": "Не заполнено: {column}",
+  "It has more values than headings": "В ней больше значений, чем заголовков",
+  "{column} is not a number": "{column}: это не число",
+  "{column} is not a date": "{column}: это не дата",
+  "Add rows ({n})": {
+    "one": "Добавить {n} строку",
+    "few": "Добавить {n} строки",
+    "many": "Добавить {n} строк",
+    "other": "Добавить {n} строки"
+  },
+  "Rows added: {n}.": {
+    "one": "Добавлена {n} строка.",
+    "few": "Добавлено {n} строки.",
+    "many": "Добавлено {n} строк.",
+    "other": "Добавлено {n} строки."
+  },
+  "That did not work. Check what was added, then try again.": "Не получилось. Проверьте, что добавилось, и попробуйте ещё раз.",
+  "This is an Excel or Numbers file. Save or export it as CSV, then choose that file.": "Это файл Excel или Numbers. Сохраните его в формате CSV и выберите новый файл.",
+  "This file could not be read. Choose a CSV file.": "Не удалось прочитать файл. Выберите файл CSV.",
+  "This file is too big. The most is 5 MB.": "Файл слишком большой. Не больше 5 МБ.",
+  "This file has more than {n} rows. Split it into smaller files.": "В файле больше {n} строк. Разделите его на файлы поменьше.",
+  "This file has too many columns. Keep only the ones you need, then choose it again.": "В файле слишком много столбцов. Оставьте только нужные и выберите файл ещё раз.",
+  "There are no rows under the headings.": "Под заголовками нет ни одной строки."
+}

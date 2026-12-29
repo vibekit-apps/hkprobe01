@@ -1,0 +1,23 @@
+{
+  "Notices": "通知",
+  "Turn on": "开启",
+  "Turn off": "关闭",
+  "Hear about news on this device, also when the app is closed.": "在此设备上接收最新消息，应用关闭时也能收到。",
+  "They come to this device, also when the app is closed.": "通知会发送到此设备，应用关闭时也能收到。",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "在 iPhone 或 iPad 上：轻点“共享”，再轻点“添加到主屏幕”。然后从主屏幕打开应用，即可开启通知。",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "通知需要 iOS 16.4 或更高版本。请更新此设备后再开启。",
+  "Open the app in a tab of its own to turn them on.": "请在单独的标签页中打开应用，再开启通知。",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "此应用的通知已被屏蔽。请在浏览器设置中允许此应用发送通知。无痕窗口始终会屏蔽通知。",
+  "This browser cannot show them here. Try another one, and not in a private window.": "此浏览器无法在这里显示通知。请换一个浏览器，且不要使用无痕窗口。",
+  "The browser was not allowed to show them, so they stay off.": "浏览器未获准显示通知，因此通知保持关闭。",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "操作未成功。请稍后重试。在无痕窗口中无法开启通知。",
+  "That did not work. Try again in a moment.": "操作未成功。请稍后重试。",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "通知已关闭。此设备暂时未能从列表中移除，因此可能还会收到一条通知，其中只有应用的地址，没有文字。打开应用时会重试。",
+  "Your sign-in ended. Sign in again.": "登录已失效。请重新登录。",
+  "Reload the page and try again.": "请刷新页面后重试。",
+  "Notices are not on here. Turn them on first.": "此处未开启通知。请先开启。",
+  "Notices do not work in this browser.": "通知在此浏览器中无法使用。",
+  "This app cannot send notices to more devices right now.": "此应用目前无法向更多设备发送通知。",
+  "It works": "设置成功",
+  "Notices come to this device.": "通知会发送到此设备。"
+}

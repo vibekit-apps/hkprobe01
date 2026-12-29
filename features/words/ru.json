@@ -1,0 +1,11 @@
+{
+  "The app took too long to answer. Check your connection and try again.": "Приложение слишком долго не отвечает. Проверьте соединение и попробуйте ещё раз.",
+  "No connection. Check it and try again.": "Нет соединения. Проверьте его и попробуйте ещё раз.",
+  "Something went wrong. Try again.": "Что-то пошло не так. Попробуйте ещё раз.",
+  "Too many tries. Wait a moment and try again.": "Слишком много попыток. Подождите немного и попробуйте ещё раз.",
+  "That is too long to send": "Это слишком длинно для отправки",
+  "That could not be read": "Не удалось это прочитать",
+  "Look only: nothing is saved while the agent is looking as the owner": "Только просмотр: пока агент смотрит от имени владельца, ничего не сохраняется",
+  "Unavailable for a moment: try again shortly": "Временно недоступно: попробуйте чуть позже",
+  "Busy for a moment, so nothing was saved. Try again.": "Сейчас всё занято, поэтому ничего не сохранено. Попробуйте ещё раз."
+}

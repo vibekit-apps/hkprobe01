@@ -1,0 +1,11 @@
+{
+  "The app took too long to answer. Check your connection and try again.": "האפליקציה לא הגיבה בזמן. כדאי לבדוק את החיבור ולנסות שוב.",
+  "No connection. Check it and try again.": "אין חיבור. כדאי לבדוק אותו ולנסות שוב.",
+  "Something went wrong. Try again.": "משהו השתבש. כדאי לנסות שוב.",
+  "Too many tries. Wait a moment and try again.": "יותר מדי ניסיונות. כדאי לחכות רגע ולנסות שוב.",
+  "That is too long to send": "זה ארוך מדי לשליחה",
+  "That could not be read": "לא ניתן היה לקרוא את זה",
+  "Look only: nothing is saved while the agent is looking as the owner": "לצפייה בלבד: דבר לא נשמר בזמן שהסוכן צופה בתור הבעלים",
+  "Unavailable for a moment: try again shortly": "לא זמין כרגע: כדאי לנסות שוב בעוד רגע",
+  "Busy for a moment, so nothing was saved. Try again.": "יש עומס רגעי ולכן דבר לא נשמר. כדאי לנסות שוב."
+}

@@ -1,0 +1,58 @@
+{
+  "Close": "Fechar",
+  "Download": "Baixar",
+  "Share or save": "Compartilhar ou salvar",
+  "Cancel": "Cancelar",
+  "Your file is ready": "Seu arquivo está pronto",
+  "Downloading {name}": "Baixando {name}",
+  "If nothing is saved, open the app in its own tab.": "Se nada for salvo, abra o app em uma aba própria.",
+  "This preview cannot save files. Open the app in its own tab and try again.": "Esta prévia não pode salvar arquivos. Abra o app em uma aba própria e tente de novo.",
+  "Sharing did not work here. Use Download.": "Não foi possível compartilhar aqui. Use “Baixar”.",
+  "There is nothing to export yet.": "Ainda não há nada para exportar.",
+  "The list could not be read. Try again.": "Não foi possível ler a lista. Tente de novo.",
+  "Making page {n} of {total}…": "Criando a página {n} de {total}…",
+  "A PDF holds up to {n} rows. Use the spreadsheet for a longer list.": "Um PDF comporta até {n} linhas. Para uma lista maior, use a planilha.",
+  "This list would fill more than {n} pages. Use the spreadsheet for it.": "Esta lista ocuparia mais de {n} páginas. Use a planilha para ela.",
+  "The PDF could not be made on this device.": "Não foi possível criar o PDF neste aparelho.",
+  "TRUE": "Sim",
+  "FALSE": "Não",
+  "Add from a spreadsheet": "Adicionar de uma planilha",
+  "Choose a file": "Escolher um arquivo",
+  "Leave out": "Não usar",
+  "Adding…": "Adicionando…",
+  "Choose a CSV file. In Excel, Numbers or Google Sheets, save or export the sheet as CSV. The first row holds the headings.": "Escolha um arquivo CSV. No Excel, no Numbers ou no Planilhas Google, salve ou exporte a planilha como CSV. A primeira linha contém os títulos.",
+  "Rows to add: {n}.": {
+    "one": "{n} linha pronta para adicionar.",
+    "other": "{n} linhas prontas para adicionar."
+  },
+  "Rows that cannot be added: {n}.": {
+    "one": "{n} linha não pode ser adicionada.",
+    "other": "{n} linhas não podem ser adicionadas."
+  },
+  "Row {n}: {why}": "Linha {n}: {why}",
+  "More rows with problems: {n}.": {
+    "one": "Mais {n} linha com problema.",
+    "other": "Mais {n} linhas com problemas."
+  },
+  "Choose which column is {column}.": "Escolha qual coluna é {column}.",
+  "More than one column could be {column}. Check that the right one is chosen.": "Mais de uma coluna pode ser {column}. Confira se a certa está escolhida.",
+  "{column} is empty": "Falta {column}",
+  "It has more values than headings": "Ela tem mais valores do que títulos",
+  "{column} is not a number": "{column} não é um número",
+  "{column} is not a date": "{column} não é uma data",
+  "Add rows ({n})": {
+    "one": "Adicionar {n} linha",
+    "other": "Adicionar {n} linhas"
+  },
+  "Rows added: {n}.": {
+    "one": "{n} linha adicionada.",
+    "other": "{n} linhas adicionadas."
+  },
+  "That did not work. Check what was added, then try again.": "Não funcionou. Veja o que foi adicionado e tente de novo.",
+  "This is an Excel or Numbers file. Save or export it as CSV, then choose that file.": "Este é um arquivo do Excel ou do Numbers. Salve ou exporte como CSV e escolha esse arquivo.",
+  "This file could not be read. Choose a CSV file.": "Não foi possível ler este arquivo. Escolha um arquivo CSV.",
+  "This file is too big. The most is 5 MB.": "Este arquivo é grande demais. O máximo é 5 MB.",
+  "This file has more than {n} rows. Split it into smaller files.": "Este arquivo tem mais de {n} linhas. Divida em arquivos menores.",
+  "This file has too many columns. Keep only the ones you need, then choose it again.": "Este arquivo tem colunas demais. Deixe só as necessárias e escolha o arquivo de novo.",
+  "There are no rows under the headings.": "Não há linhas abaixo dos títulos."
+}

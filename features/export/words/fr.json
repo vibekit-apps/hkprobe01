@@ -1,0 +1,58 @@
+{
+  "Close": "Fermer",
+  "Download": "Télécharger",
+  "Share or save": "Partager ou enregistrer",
+  "Cancel": "Annuler",
+  "Your file is ready": "Votre fichier est prêt",
+  "Downloading {name}": "Téléchargement de {name}",
+  "If nothing is saved, open the app in its own tab.": "Si rien n’est enregistré, ouvrez l’app dans son propre onglet.",
+  "This preview cannot save files. Open the app in its own tab and try again.": "Cet aperçu ne peut pas enregistrer de fichiers. Ouvrez l’app dans son propre onglet et réessayez.",
+  "Sharing did not work here. Use Download.": "Le partage n’a pas fonctionné ici. Utilisez « Télécharger ».",
+  "There is nothing to export yet.": "Il n’y a encore rien à exporter.",
+  "The list could not be read. Try again.": "La liste n’a pas pu être lue. Réessayez.",
+  "Making page {n} of {total}…": "Création de la page {n} sur {total}…",
+  "A PDF holds up to {n} rows. Use the spreadsheet for a longer list.": "Un PDF contient jusqu’à {n} lignes. Pour une liste plus longue, choisissez le tableur.",
+  "This list would fill more than {n} pages. Use the spreadsheet for it.": "Cette liste remplirait plus de {n} pages. Choisissez plutôt le tableur.",
+  "The PDF could not be made on this device.": "Le PDF n’a pas pu être créé sur cet appareil.",
+  "TRUE": "Oui",
+  "FALSE": "Non",
+  "Add from a spreadsheet": "Ajouter depuis un tableur",
+  "Choose a file": "Choisir un fichier",
+  "Leave out": "Ne pas utiliser",
+  "Adding…": "Ajout en cours…",
+  "Choose a CSV file. In Excel, Numbers or Google Sheets, save or export the sheet as CSV. The first row holds the headings.": "Choisissez un fichier CSV. Dans Excel, Numbers ou Google Sheets, enregistrez ou exportez la feuille en CSV. La première ligne contient les en-têtes.",
+  "Rows to add: {n}.": {
+    "one": "{n} ligne prête à ajouter.",
+    "other": "{n} lignes prêtes à ajouter."
+  },
+  "Rows that cannot be added: {n}.": {
+    "one": "{n} ligne ne peut pas être ajoutée.",
+    "other": "{n} lignes ne peuvent pas être ajoutées."
+  },
+  "Row {n}: {why}": "Ligne {n} : {why}",
+  "More rows with problems: {n}.": {
+    "one": "{n} autre ligne avec un problème.",
+    "other": "{n} autres lignes avec des problèmes."
+  },
+  "Choose which column is {column}.": "Choisissez quelle colonne est {column}.",
+  "More than one column could be {column}. Check that the right one is chosen.": "Plusieurs colonnes pourraient être {column}. Vérifiez que la bonne est choisie.",
+  "{column} is empty": "{column} est vide",
+  "It has more values than headings": "Elle a plus de valeurs que d'en-têtes",
+  "{column} is not a number": "{column} n’est pas un nombre",
+  "{column} is not a date": "{column} n’est pas une date",
+  "Add rows ({n})": {
+    "one": "Ajouter {n} ligne",
+    "other": "Ajouter {n} lignes"
+  },
+  "Rows added: {n}.": {
+    "one": "{n} ligne ajoutée.",
+    "other": "{n} lignes ajoutées."
+  },
+  "That did not work. Check what was added, then try again.": "Cela n’a pas marché. Vérifiez ce qui a été ajouté, puis réessayez.",
+  "This is an Excel or Numbers file. Save or export it as CSV, then choose that file.": "C’est un fichier Excel ou Numbers. Enregistrez-le ou exportez-le en CSV, puis choisissez ce fichier.",
+  "This file could not be read. Choose a CSV file.": "Ce fichier n’a pas pu être lu. Choisissez un fichier CSV.",
+  "This file is too big. The most is 5 MB.": "Ce fichier est trop gros. Le maximum est de 5 Mo.",
+  "This file has more than {n} rows. Split it into smaller files.": "Ce fichier a plus de {n} lignes. Divisez-le en fichiers plus petits.",
+  "This file has too many columns. Keep only the ones you need, then choose it again.": "Ce fichier a trop de colonnes. Gardez seulement celles qu’il vous faut, puis choisissez-le à nouveau.",
+  "There are no rows under the headings.": "Il n’y a aucune ligne sous les en-têtes."
+}

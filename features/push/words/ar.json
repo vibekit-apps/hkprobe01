@@ -1,0 +1,23 @@
+{
+  "Notices": "الإشعارات",
+  "Turn on": "تفعيل",
+  "Turn off": "إيقاف",
+  "Hear about news on this device, also when the app is closed.": "لتصلك الأخبار على هذا الجهاز، حتى عندما يكون التطبيق مغلقًا.",
+  "They come to this device, also when the app is closed.": "تصل إلى هذا الجهاز، حتى عندما يكون التطبيق مغلقًا.",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "على iPhone أو iPad: يرجى الضغط على «مشاركة» ثم «إضافة إلى الشاشة الرئيسية». بعد ذلك يمكن تفعيلها عند فتح التطبيق من هناك.",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "تتطلب الإشعارات نظام iOS 16.4 أو أحدث. يرجى تحديث هذا الجهاز لتفعيلها.",
+  "Open the app in a tab of its own to turn them on.": "لتفعيلها، يرجى فتح التطبيق في علامة تبويب مستقلة.",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "الإشعارات محظورة لهذا التطبيق. يرجى السماح بها في إعدادات المتصفح. النافذة الخاصة تحظرها دائمًا.",
+  "This browser cannot show them here. Try another one, and not in a private window.": "لا يستطيع هذا المتصفح عرضها هنا. يرجى تجربة متصفح آخر، وليس في نافذة خاصة.",
+  "The browser was not allowed to show them, so they stay off.": "لم يُسمح للمتصفح بعرضها، لذلك تبقى متوقفة.",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "لم ينجح ذلك. يرجى المحاولة مرة أخرى بعد لحظات. لا يمكن تفعيلها في نافذة خاصة.",
+  "That did not work. Try again in a moment.": "لم ينجح ذلك. يرجى المحاولة مرة أخرى بعد لحظات.",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "الإشعارات متوقفة. تعذّرت إزالة هذا الجهاز من القائمة حتى الآن، لذلك قد يصل إشعار آخر يحمل عنوان التطبيق فقط دون أي نص. ستُعاد المحاولة عند فتح التطبيق.",
+  "Your sign-in ended. Sign in again.": "انتهت جلسة تسجيل الدخول. يرجى تسجيل الدخول مرة أخرى.",
+  "Reload the page and try again.": "يرجى إعادة تحميل الصفحة والمحاولة مرة أخرى.",
+  "Notices are not on here. Turn them on first.": "الإشعارات غير مفعّلة هنا. يرجى تفعيلها أولًا.",
+  "Notices do not work in this browser.": "الإشعارات لا تعمل في هذا المتصفح.",
+  "This app cannot send notices to more devices right now.": "لا يستطيع هذا التطبيق إرسال الإشعارات إلى أجهزة إضافية الآن.",
+  "It works": "الإشعارات تعمل",
+  "Notices come to this device.": "تصل الإشعارات إلى هذا الجهاز."
+}

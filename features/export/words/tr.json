@@ -1,0 +1,58 @@
+{
+  "Close": "Kapat",
+  "Download": "İndir",
+  "Share or save": "Paylaş veya kaydet",
+  "Cancel": "Vazgeç",
+  "Your file is ready": "Dosyanız hazır",
+  "Downloading {name}": "{name} indiriliyor",
+  "If nothing is saved, open the app in its own tab.": "Hiçbir şey kaydedilmezse uygulamayı kendi sekmesinde açın.",
+  "This preview cannot save files. Open the app in its own tab and try again.": "Bu önizleme dosya kaydedemiyor. Uygulamayı kendi sekmesinde açıp tekrar deneyin.",
+  "Sharing did not work here. Use Download.": "Burada paylaşılamadı. “İndir” düğmesini kullanın.",
+  "There is nothing to export yet.": "Henüz dışa aktarılacak bir şey yok.",
+  "The list could not be read. Try again.": "Liste okunamadı. Tekrar deneyin.",
+  "Making page {n} of {total}…": "Sayfa {n} / {total} hazırlanıyor…",
+  "A PDF holds up to {n} rows. Use the spreadsheet for a longer list.": "Bir PDF en fazla {n} satır alır. Daha uzun liste için tabloyu kullanın.",
+  "This list would fill more than {n} pages. Use the spreadsheet for it.": "Bu liste {n} sayfadan fazla tutar. Bunun için tabloyu kullanın.",
+  "The PDF could not be made on this device.": "PDF bu cihazda oluşturulamadı.",
+  "TRUE": "Evet",
+  "FALSE": "Hayır",
+  "Add from a spreadsheet": "Tablodan ekle",
+  "Choose a file": "Dosya seç",
+  "Leave out": "Kullanma",
+  "Adding…": "Ekleniyor…",
+  "Choose a CSV file. In Excel, Numbers or Google Sheets, save or export the sheet as CSV. The first row holds the headings.": "Bir CSV dosyası seçin. Excel, Numbers veya Google E-Tablolar’da sayfayı CSV olarak kaydedin veya dışa aktarın. İlk satırda başlıklar bulunur.",
+  "Rows to add: {n}.": {
+    "one": "{n} satır eklenmeye hazır.",
+    "other": "{n} satır eklenmeye hazır."
+  },
+  "Rows that cannot be added: {n}.": {
+    "one": "{n} satır eklenemiyor.",
+    "other": "{n} satır eklenemiyor."
+  },
+  "Row {n}: {why}": "Satır {n}: {why}",
+  "More rows with problems: {n}.": {
+    "one": "Sorunlu {n} satır daha.",
+    "other": "Sorunlu {n} satır daha."
+  },
+  "Choose which column is {column}.": "Hangi sütunun {column} olduğunu seçin.",
+  "More than one column could be {column}. Check that the right one is chosen.": "Birden fazla sütun {column} olabilir. Doğru olanın seçildiğini kontrol edin.",
+  "{column} is empty": "{column} boş",
+  "It has more values than headings": "Başlıklardan daha fazla değer var",
+  "{column} is not a number": "{column} bir sayı değil",
+  "{column} is not a date": "{column} bir tarih değil",
+  "Add rows ({n})": {
+    "one": "{n} satır ekle",
+    "other": "{n} satır ekle"
+  },
+  "Rows added: {n}.": {
+    "one": "{n} satır eklendi.",
+    "other": "{n} satır eklendi."
+  },
+  "That did not work. Check what was added, then try again.": "İşe yaramadı. Neyin eklendiğine bakıp tekrar deneyin.",
+  "This is an Excel or Numbers file. Save or export it as CSV, then choose that file.": "Bu bir Excel veya Numbers dosyası. CSV olarak kaydedin veya dışa aktarın, sonra o dosyayı seçin.",
+  "This file could not be read. Choose a CSV file.": "Bu dosya okunamadı. Bir CSV dosyası seçin.",
+  "This file is too big. The most is 5 MB.": "Bu dosya çok büyük. En fazla 5 MB olabilir.",
+  "This file has more than {n} rows. Split it into smaller files.": "Bu dosyada {n} satırdan fazlası var. Daha küçük dosyalara bölün.",
+  "This file has too many columns. Keep only the ones you need, then choose it again.": "Bu dosyada çok fazla sütun var. Yalnızca gerekenleri bırakıp yeniden seçin.",
+  "There are no rows under the headings.": "Başlıkların altında satır yok."
+}

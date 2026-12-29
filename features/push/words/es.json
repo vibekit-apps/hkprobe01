@@ -1,0 +1,23 @@
+{
+  "Notices": "Notificaciones",
+  "Turn on": "Activar",
+  "Turn off": "Desactivar",
+  "Hear about news on this device, also when the app is closed.": "Entérate de las novedades en este dispositivo, también con la app cerrada.",
+  "They come to this device, also when the app is closed.": "Llegan a este dispositivo, también con la app cerrada.",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "En un iPhone o iPad: toca Compartir y luego Agregar a Inicio. Abre la app desde ahí para activarlas.",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "Necesitan iOS 16.4 o posterior. Actualiza este dispositivo para activarlas.",
+  "Open the app in a tab of its own to turn them on.": "Abre la app en su propia pestaña para activarlas.",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "Están bloqueadas para esta app. Permite sus notificaciones en los ajustes del navegador. Una ventana privada siempre las bloquea.",
+  "This browser cannot show them here. Try another one, and not in a private window.": "Este navegador no puede mostrarlas aquí. Prueba con otro, y no en una ventana privada.",
+  "The browser was not allowed to show them, so they stay off.": "El navegador no recibió permiso para mostrarlas, así que siguen desactivadas.",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "No funcionó. Inténtalo de nuevo en un momento. En una ventana privada no se pueden activar.",
+  "That did not work. Try again in a moment.": "No funcionó. Inténtalo de nuevo en un momento.",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "Están desactivadas. Todavía no se pudo quitar este dispositivo de la lista, así que aún puede llegar una, solo con la dirección de la app y sin texto. Se intentará de nuevo cuando abras la app.",
+  "Your sign-in ended. Sign in again.": "Tu sesión terminó. Inicia sesión de nuevo.",
+  "Reload the page and try again.": "Recarga la página e inténtalo de nuevo.",
+  "Notices are not on here. Turn them on first.": "Las notificaciones no están activadas aquí. Actívalas primero.",
+  "Notices do not work in this browser.": "Las notificaciones no funcionan en este navegador.",
+  "This app cannot send notices to more devices right now.": "Esta app no puede enviar notificaciones a más dispositivos en este momento.",
+  "It works": "Funciona",
+  "Notices come to this device.": "Las notificaciones llegan a este dispositivo."
+}

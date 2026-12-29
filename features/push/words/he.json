@@ -1,0 +1,23 @@
+{
+  "Notices": "התראות",
+  "Turn on": "הפעלה",
+  "Turn off": "כיבוי",
+  "Hear about news on this device, also when the app is closed.": "עדכונים במכשיר הזה, גם כשהאפליקציה סגורה.",
+  "They come to this device, also when the app is closed.": "הן מגיעות למכשיר הזה, גם כשהאפליקציה סגורה.",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "ב-iPhone או ב-iPad: יש להקיש על \"שיתוף\" ואז על \"הוספה למסך הבית\". כדי להפעיל אותן, יש לפתוח את האפליקציה משם.",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "הן דורשות iOS 16.4 ומעלה. יש לעדכן את המכשיר הזה כדי להפעיל אותן.",
+  "Open the app in a tab of its own to turn them on.": "כדי להפעיל אותן, יש לפתוח את האפליקציה בכרטיסייה נפרדת.",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "הן חסומות באפליקציה הזו. יש לאשר לה התראות בהגדרות הדפדפן. חלון פרטי תמיד חוסם אותן.",
+  "This browser cannot show them here. Try another one, and not in a private window.": "הדפדפן הזה לא יכול להציג אותן כאן. כדאי לנסות דפדפן אחר, ולא בחלון פרטי.",
+  "The browser was not allowed to show them, so they stay off.": "הדפדפן לא קיבל אישור להציג אותן, ולכן הן נשארות כבויות.",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "זה לא הצליח. אפשר לנסות שוב בעוד רגע. בחלון פרטי אי אפשר להפעיל אותן.",
+  "That did not work. Try again in a moment.": "זה לא הצליח. אפשר לנסות שוב בעוד רגע.",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "הן כבויות. עדיין לא היה אפשר להסיר את המכשיר הזה מהרשימה, ולכן ייתכן שתגיע עוד אחת, רק עם כתובת האפליקציה ובלי טקסט. יהיה ניסיון נוסף בפתיחת האפליקציה.",
+  "Your sign-in ended. Sign in again.": "ההתחברות הסתיימה. יש להתחבר שוב.",
+  "Reload the page and try again.": "כדאי לטעון את הדף מחדש ולנסות שוב.",
+  "Notices are not on here. Turn them on first.": "ההתראות לא מופעלות כאן. יש להפעיל אותן קודם.",
+  "Notices do not work in this browser.": "התראות לא עובדות בדפדפן הזה.",
+  "This app cannot send notices to more devices right now.": "האפליקציה לא יכולה לשלוח כרגע התראות למכשירים נוספים.",
+  "It works": "זה עובד",
+  "Notices come to this device.": "ההתראות מגיעות למכשיר הזה."
+}

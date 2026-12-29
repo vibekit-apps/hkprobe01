@@ -1,0 +1,23 @@
+{
+  "Notices": "Уведомления",
+  "Turn on": "Включить",
+  "Turn off": "Выключить",
+  "Hear about news on this device, also when the app is closed.": "Узнавайте новости на этом устройстве, даже когда приложение закрыто.",
+  "They come to this device, also when the app is closed.": "Они приходят на это устройство, даже когда приложение закрыто.",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "На iPhone или iPad: нажмите «Поделиться», затем «На экран „Домой“». Откройте приложение оттуда, чтобы включить уведомления.",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "Для них нужна iOS 16.4 или новее. Обновите это устройство, чтобы включить их.",
+  "Open the app in a tab of its own to turn them on.": "Чтобы включить их, откройте приложение в отдельной вкладке.",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "Для этого приложения они заблокированы. Разрешите ему уведомления в настройках браузера. В приватном окне они всегда заблокированы.",
+  "This browser cannot show them here. Try another one, and not in a private window.": "Этот браузер не может показывать их здесь. Попробуйте другой, и не в приватном окне.",
+  "The browser was not allowed to show them, so they stay off.": "Браузеру не разрешили их показывать, поэтому они остаются выключенными.",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "Не получилось. Попробуйте ещё раз чуть позже. В приватном окне их включить нельзя.",
+  "That did not work. Try again in a moment.": "Не получилось. Попробуйте ещё раз чуть позже.",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "Они выключены. Убрать это устройство из списка пока не удалось, поэтому одно ещё может прийти, только с адресом приложения и без текста. Попытка повторится, когда вы откроете приложение.",
+  "Your sign-in ended. Sign in again.": "Сеанс завершён. Войдите снова.",
+  "Reload the page and try again.": "Обновите страницу и попробуйте ещё раз.",
+  "Notices are not on here. Turn them on first.": "Уведомления здесь не включены. Сначала включите их.",
+  "Notices do not work in this browser.": "В этом браузере уведомления не работают.",
+  "This app cannot send notices to more devices right now.": "Сейчас это приложение не может отправлять уведомления на другие устройства.",
+  "It works": "Всё работает",
+  "Notices come to this device.": "Уведомления приходят на это устройство."
+}

@@ -1,0 +1,23 @@
+{
+  "Notices": "Bildirimler",
+  "Turn on": "Aç",
+  "Turn off": "Kapat",
+  "Hear about news on this device, also when the app is closed.": "Uygulama kapalıyken de yeniliklerden bu cihazda haberdar olun.",
+  "They come to this device, also when the app is closed.": "Uygulama kapalıyken de bu cihaza gelirler.",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "iPhone veya iPad'de: Paylaş'a, sonra Ana Ekrana Ekle'ye dokunun. Bildirimleri açmak için uygulamayı oradan başlatın.",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "Bunun için iOS 16.4 veya üzeri gerekir. Açmak için bu cihazı güncelleyin.",
+  "Open the app in a tab of its own to turn them on.": "Bildirimleri açmak için uygulamayı ayrı bir sekmede başlatın.",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "Bu uygulama için engellenmişler. Tarayıcı ayarlarından uygulamanın bildirimlerine izin verin. Gizli pencere onları her zaman engeller.",
+  "This browser cannot show them here. Try another one, and not in a private window.": "Bu tarayıcı onları burada gösteremiyor. Başka bir tarayıcı deneyin, gizli pencerede de olmasın.",
+  "The browser was not allowed to show them, so they stay off.": "Tarayıcıya onları gösterme izni verilmedi, bu yüzden kapalı kalıyorlar.",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "Olmadı. Biraz sonra tekrar deneyin. Gizli pencerede açılamazlar.",
+  "That did not work. Try again in a moment.": "Olmadı. Biraz sonra tekrar deneyin.",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "Kapalılar. Bu cihaz henüz listeden çıkarılamadı, bu yüzden bir tane daha gelebilir; içinde yalnızca uygulamanın adresi olur, metin olmaz. Uygulamayı açtığınızda yeniden denenir.",
+  "Your sign-in ended. Sign in again.": "Oturumunuz sona erdi. Tekrar giriş yapın.",
+  "Reload the page and try again.": "Sayfayı yenileyip tekrar deneyin.",
+  "Notices are not on here. Turn them on first.": "Bildirimler burada açık değil. Önce onları açın.",
+  "Notices do not work in this browser.": "Bildirimler bu tarayıcıda çalışmıyor.",
+  "This app cannot send notices to more devices right now.": "Bu uygulama şu anda daha fazla cihaza bildirim gönderemiyor.",
+  "It works": "Çalışıyor",
+  "Notices come to this device.": "Bildirimler bu cihaza geliyor."
+}

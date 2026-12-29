@@ -1,0 +1,10 @@
+{
+  "Visits": "Visitas",
+  "The last {n} days. Counted without cookies.": {
+    "one": "El último día. Recuento sin cookies.",
+    "other": "Los últimos {n} días. Recuento sin cookies."
+  },
+  "Visitors": "Visitantes",
+  "Visits a day, most {n}": "Visitas por día, máximo {n}",
+  "Today": "Hoy"
+}

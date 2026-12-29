@@ -1,0 +1,23 @@
+{
+  "Notices": "Benachrichtigungen",
+  "Turn on": "Einschalten",
+  "Turn off": "Ausschalten",
+  "Hear about news on this device, also when the app is closed.": "Erfahren Sie Neues auf diesem Gerät, auch wenn die App geschlossen ist.",
+  "They come to this device, also when the app is closed.": "Sie kommen auf dieses Gerät, auch wenn die App geschlossen ist.",
+  "On an iPhone or iPad: tap Share, then Add to Home Screen. Open the app from there to turn them on.": "Auf dem iPhone oder iPad: Tippen Sie auf „Teilen“, dann auf „Zum Home-Bildschirm“. Öffnen Sie die App von dort, um sie einzuschalten.",
+  "They need iOS 16.4 or later. Update this device to turn them on.": "Dafür ist iOS 16.4 oder neuer nötig. Aktualisieren Sie dieses Gerät, um sie einzuschalten.",
+  "Open the app in a tab of its own to turn them on.": "Öffnen Sie die App in einem eigenen Tab, um sie einzuschalten.",
+  "They are blocked for this app. Allow notifications for it in the browser's settings. A private window always blocks them.": "Sie sind für diese App blockiert. Erlauben Sie ihr Benachrichtigungen in den Einstellungen des Browsers. Ein privates Fenster blockiert sie immer.",
+  "This browser cannot show them here. Try another one, and not in a private window.": "Dieser Browser kann sie hier nicht anzeigen. Versuchen Sie es mit einem anderen und nicht in einem privaten Fenster.",
+  "The browser was not allowed to show them, so they stay off.": "Der Browser hat keine Erlaubnis bekommen, sie anzuzeigen, deshalb bleiben sie aus.",
+  "That did not work. Try again in a moment. In a private window they cannot be turned on.": "Das hat nicht geklappt. Versuchen Sie es gleich noch einmal. In einem privaten Fenster lassen sie sich nicht einschalten.",
+  "That did not work. Try again in a moment.": "Das hat nicht geklappt. Versuchen Sie es gleich noch einmal.",
+  "They are off. This device could not be taken off the list yet, so one may still come, with only the address of the app and no words. It is tried again when you open the app.": "Sie sind aus. Dieses Gerät konnte noch nicht von der Liste genommen werden, deshalb kann noch eine kommen, nur mit der Adresse der App und ohne Text. Wenn Sie die App öffnen, wird es noch einmal versucht.",
+  "Your sign-in ended. Sign in again.": "Ihre Anmeldung wurde beendet. Melden Sie sich noch einmal an.",
+  "Reload the page and try again.": "Laden Sie die Seite neu und versuchen Sie es noch einmal.",
+  "Notices are not on here. Turn them on first.": "Benachrichtigungen sind hier nicht eingeschaltet. Schalten Sie sie zuerst ein.",
+  "Notices do not work in this browser.": "Benachrichtigungen funktionieren in diesem Browser nicht.",
+  "This app cannot send notices to more devices right now.": "Diese App kann zurzeit keine Benachrichtigungen an weitere Geräte senden.",
+  "It works": "Es funktioniert",
+  "Notices come to this device.": "Benachrichtigungen kommen auf diesem Gerät an."
+}

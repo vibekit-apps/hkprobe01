@@ -1,0 +1,11 @@
+{
+  "The app took too long to answer. Check your connection and try again.": "Uygulama çok geç yanıt verdi. Bağlantınızı kontrol edip tekrar deneyin.",
+  "No connection. Check it and try again.": "Bağlantı yok. Kontrol edip tekrar deneyin.",
+  "Something went wrong. Try again.": "Bir şeyler ters gitti. Tekrar deneyin.",
+  "Too many tries. Wait a moment and try again.": "Çok fazla deneme yapıldı. Biraz bekleyip tekrar deneyin.",
+  "That is too long to send": "Bu, göndermek için çok uzun",
+  "That could not be read": "Bu okunamadı",
+  "Look only: nothing is saved while the agent is looking as the owner": "Yalnızca görüntüleme: aracı, sahip olarak bakarken hiçbir şey kaydedilmez",
+  "Unavailable for a moment: try again shortly": "Şu an kullanılamıyor: birazdan tekrar deneyin",
+  "Busy for a moment, so nothing was saved. Try again.": "Şu an meşgul, bu yüzden hiçbir şey kaydedilmedi. Tekrar deneyin."
+}

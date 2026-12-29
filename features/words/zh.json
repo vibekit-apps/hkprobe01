@@ -1,0 +1,11 @@
+{
+  "The app took too long to answer. Check your connection and try again.": "应用响应超时。请检查网络连接后重试。",
+  "No connection. Check it and try again.": "没有网络连接。请检查后重试。",
+  "Something went wrong. Try again.": "出了点问题，请重试。",
+  "Too many tries. Wait a moment and try again.": "尝试次数过多，请稍候再试。",
+  "That is too long to send": "内容过长，无法发送",
+  "That could not be read": "无法读取该内容",
+  "Look only: nothing is saved while the agent is looking as the owner": "仅供查看：代理以所有者身份查看时不会保存任何内容",
+  "Unavailable for a moment: try again shortly": "暂时不可用，请稍后重试",
+  "Busy for a moment, so nothing was saved. Try again.": "系统暂时繁忙，内容未保存。请重试。"
+}

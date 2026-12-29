@@ -1,0 +1,11 @@
+{
+  "The app took too long to answer. Check your connection and try again.": "استغرق التطبيق وقتًا طويلًا في الرد. يرجى التحقق من الاتصال والمحاولة مرة أخرى.",
+  "No connection. Check it and try again.": "لا يوجد اتصال. يرجى التحقق منه والمحاولة مرة أخرى.",
+  "Something went wrong. Try again.": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+  "Too many tries. Wait a moment and try again.": "محاولات كثيرة جدًا. يرجى الانتظار قليلًا ثم المحاولة مرة أخرى.",
+  "That is too long to send": "هذا أطول من أن يُرسل",
+  "That could not be read": "تعذّرت قراءة ذلك",
+  "Look only: nothing is saved while the agent is looking as the owner": "للعرض فقط: لا يُحفظ شيء أثناء تصفح الوكيل بصفة المالك",
+  "Unavailable for a moment: try again shortly": "غير متاح للحظات: يرجى المحاولة بعد قليل",
+  "Busy for a moment, so nothing was saved. Try again.": "التطبيق مشغول للحظات، لذلك لم يُحفظ شيء. يرجى المحاولة مرة أخرى."
+}

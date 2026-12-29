@@ -1,0 +1,9 @@
+{
+  "Visits": "访问次数",
+  "The last {n} days. Counted without cookies.": {
+    "other": "最近 {n} 天。统计时不使用 Cookie。"
+  },
+  "Visitors": "访客",
+  "Visits a day, most {n}": "每日访问次数，最高 {n}",
+  "Today": "今天"
+}

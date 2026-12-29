@@ -1,0 +1,11 @@
+{
+  "The app took too long to answer. Check your connection and try again.": "La app tardó demasiado en responder. Revisa tu conexión e inténtalo de nuevo.",
+  "No connection. Check it and try again.": "Sin conexión. Revísala e inténtalo de nuevo.",
+  "Something went wrong. Try again.": "Algo salió mal. Inténtalo de nuevo.",
+  "Too many tries. Wait a moment and try again.": "Demasiados intentos. Espera un momento e inténtalo de nuevo.",
+  "That is too long to send": "Es demasiado largo para enviarlo",
+  "That could not be read": "No se pudo leer",
+  "Look only: nothing is saved while the agent is looking as the owner": "Solo lectura: no se guarda nada mientras el agente mira como propietario",
+  "Unavailable for a moment: try again shortly": "No disponible por un momento: inténtalo de nuevo en breve",
+  "Busy for a moment, so nothing was saved. Try again.": "Ocupado por un momento, así que no se guardó nada. Inténtalo de nuevo."
+}

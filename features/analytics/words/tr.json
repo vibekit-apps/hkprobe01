@@ -1,0 +1,10 @@
+{
+  "Visits": "Ziyaretler",
+  "The last {n} days. Counted without cookies.": {
+    "one": "Son gün. Çerez kullanılmadan sayılır.",
+    "other": "Son {n} gün. Çerez kullanılmadan sayılır."
+  },
+  "Visitors": "Ziyaretçiler",
+  "Visits a day, most {n}": "Günlük ziyaretler, en yüksek {n}",
+  "Today": "Bugün"
+}
