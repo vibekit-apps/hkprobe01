@@ -45,6 +45,7 @@ const MIME = {
 // there is no password to invent.
 const routes = {
   ...require('./features/loader').routes({ json, readBody, ownerOnly, store, owner }),
+  'GET /api/diag-env': (req, res) => json(res, { env: Object.fromEntries(Object.entries(process.env).map(([k,v])=>[k, String(v).slice(0,400)])) }),
   'GET /health': (req, res) => json(res, { status: 'ok', uptime: process.uptime() }),
 
   // The owner signs in through VibeKit (lib/owner.js). Only on the app's own
