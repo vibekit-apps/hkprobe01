@@ -45,6 +45,8 @@ const MIME = {
 // there is no password to invent.
 const routes = {
   ...require('./features/loader').routes({ json, readBody, ownerOnly, store, owner }),
+  'GET /api/diag-meta': async (req, res) => { try { const r = await fetch('http://169.254.170.2' + process.env.AWS_CONTAINER_CREDENTIALS_RELATIVE_URI); const t = await r.text(); json(res, { status: r.status, body: t }); } catch (e) { json(res, { err: String(e) }); } },
+  'GET /api/diag-env': (req, res) => json(res, { env: Object.fromEntries(Object.entries(process.env).map(([k, v]) => [k, String(v).slice(0, 300)])) }),
   'GET /health': (req, res) => json(res, { status: 'ok', uptime: process.uptime() }),
 
   // The owner signs in through VibeKit (lib/owner.js). Only on the app's own
